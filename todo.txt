@@ -1,0 +1,4 @@
+My To-Do List
+1. Complete Git Laboratory Activity
+2. Study for upcoming exam
+3. Submit project documentation
